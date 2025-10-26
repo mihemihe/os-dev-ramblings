@@ -1,0 +1,314 @@
+
+											   ********* 256 bytes per block ******
+                                        0 Kb   ------------------------------------ 0x0000_0000					0		Byte mark
+											   |                                  |
+											   |                                  |
+											   |       IVT (1,024 bytes)          |
+										1 Kb   |__________________________________| last byte 0x0000_03FF		1,023	byte mark
+											   |_______BDA___(256_bytes)__________| last byte 0x0000_04FF		1,279	byte mark
+											   |                                  |
+											   |                                  |
+										2 Kb   |                                  | last byte 0x0000_07FF		2,047	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+										3 Kb   |                                  | last byte 0x0000_0BFF		3,071	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+										4 Kb   |                                  | last byte 0x0000_0FFF		4,095	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+										5 Kb   |                                  | last byte 0x0000_13FF		5,119	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+										6 Kb   |                                  | last byte 0x0000_17FF		6,143	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+										7 Kb   |         30,464 bytes FREE        | last byte 0x0000_1BFF		7,167	byte mark
+											   |         0x7700 bytes FREE        |
+											   |                                  |
+											   |                                  |
+										8 Kb   |                                  | last byte 0x0000_1FFF		8,191	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+										9 Kb   |                                  | last byte 0x0000_23FF		9,215	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   10 Kb   |                                  | last byte 0x0000_27FF		10,239	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   11 Kb   |                                  | last byte 0x0000_2BFF		11,263	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   12 Kb   |                                  | last byte 0x0000_2FFF		12,287	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+								       13 Kb   |                                  | last byte 0x0000_33FF		13,311	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+								       14 Kb   |                                  | last byte 0x0000_37FF		14,335	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+								       15 Kb   |         30,464 bytes FREE        | last byte 0x0000_3BFF		15,359	byte mark
+											   |         0x7700 bytes FREE        |
+											   |                                  |
+											   |                                  |
+								       16 Kb   |                                  | last byte 0x0000_3FFF		16,383	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+								       17 Kb   |                                  | last byte 0x0000_43FF		17,407	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+								       18 Kb   |                                  | last byte 0x0000_47FF		18,431	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+								       19 Kb   |                                  | last byte 0x0000_4BFF		19,455	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   20 Kb   |                                  | last byte 0x0000_4FFF		20,479	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   21 Kb   |                                  | last byte 0x0000_53FF		21,503	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   22 Kb   |         30,464 bytes FREE        | last byte 0x0000_57FF		22,527	byte mark
+											   |         0x7700 bytes FREE        |
+											   |                                  |
+											   |                                  |
+									   23 Kb   |                                  | last byte 0x0000_5BFF		23,551	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   24 Kb   |                                  | last byte 0x0000_5FFF		24,575	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   25 Kb   |                                  | last byte 0x0000_63FF		25,599	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   26 Kb   |                                  | last byte 0x0000_67FF		26,623	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   27 Kb   |                                  | last byte 0x0000_6BFF		27,647	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   28 Kb   |                                  | last byte 0x0000_6FFF		28,671	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   29 Kb   |                                  | last byte 0x0000_73FF		29,695	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   30 Kb   |    ^    ^    ^    ^    ^    ^    | last byte 0x0000_77FF		30,719	byte mark
+											   |    |    |    |    |    |    |    |
+											   |    ^     STACK DOWNWARDS    ^    |
+											   |    ^    ^    ^    ^    ^    ^    |
+									   31 Kb   |__________________________________| last byte 0x0000_7BFF		31,743	byte mark
+                       0x0000_7C00 first byte  |      BOOTLOADER SECTOR COPY      |
+											   |___________(512_bytes)____________| last byte 0x0000_7DFF		32,255	byte mark
+                       0x0000_7E00 first byte  |                                  |
+									   32 Kb   |                                  | last byte 0x0000_7FFF		32,767	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   33 Kb   |     FLOPPY DISK READ->COPY       | last byte 0x0000_83FF		33,791	byte mark
+											   |   (60 sectors, 30,720 bytes)     |
+											   |   (60 sectors, 0x7800 bytes)     |
+											   |                                  |
+									   34 Kb   |                                  | last byte 0x0000_87FF		34,815	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   35 Kb   |                                  | last byte 0x0000_8BFF		35,839	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   36 Kb   |                                  | last byte 0x0000_8FFF		36,863	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   37 Kb   |                                  | last byte 0x0000_93FF		37,887	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   38 Kb   |                                  | last byte 0x0000_97FF		38,911	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   39 Kb   |                                  | last byte 0x0000_9BFF		39,935	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   40 Kb   |     FLOPPY DISK READ->COPY       | last byte 0x0000_9FFF		40,959	byte mark
+											   |   (60 sectors, 30,720 bytes)     |
+											   |   (60 sectors, 0x7800 bytes)     |
+											   |                                  |
+									   41 Kb   |                                  | last byte 0x0000_A3FF		41,983	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   42 Kb   |                                  | last byte 0x0000_A7FF		43,007	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   43 Kb   |                                  | last byte 0x0000_ABFF		44,031	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   44 Kb   |                                  | last byte 0x0000_AFFF		45,055	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   45 Kb   |           -O2 aprox here         | last byte 0x0000_B3FF		46,079	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   46 Kb   |                                  | last byte 0x0000_B7FF		47,103	byte mark
+											   |                                  |
+											   |     FLOPPY DISK READ->COPY       |
+											   |   (60 sectors, 30,720 bytes)     |
+									   47 Kb   |   (60 sectors, 0x7800 bytes)     | last byte 0x0000_BBFF		48,127	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   48 Kb   |                                  | last byte 0x0000_BFFF		49,151	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   49 Kb   |    -03 aprox here                | last byte 0x0000_C3FF		50,175	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   50 Kb   |                                  | last byte 0x0000_C7FF		51,199	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   51 Kb   |                                  | last byte 0x0000_CBFF		52,223	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   52 Kb   |                                  | last byte 0x0000_CFFF		53,247	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   53 Kb   |                                  | last byte 0x0000_D3FF		54,271	byte mark
+											   |     FLOPPY DISK READ->COPY       |
+											   |   (60 sectors, 30,720 bytes)     |
+											   |   (60 sectors, 0x7800 bytes)     |
+									   54 Kb   |                                  | last byte 0x0000_D7FF		55,295	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   55 Kb   |                                  | last byte 0x0000_DBFF		56,319	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   56 Kb   |                                  | last byte 0x0000_DFFF		57,343	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   57 Kb   |                                  | last byte 0x0000_E3FF		58,367	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   58 Kb   |                                  | last byte 0x0000_E7FF		59,391	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   59 Kb   |                                  | last byte 0x0000_EBFF		60,415	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   60 Kb   |                                  | last byte 0x0000_EFFF		61,439	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   61 Kb   |                                  | last byte 0x0000_F3FF		62,463	byte mark
+											   |                                  |
+											   |__________________________________|	last byte 0x0000_F5FF		62,975	byte mark
+											   |                                  |
+									   62 Kb   |                                  | last byte 0x0000_F7FF		63,487	byte mark
+											   |                                  |
+											   |           FREE                   |
+											   |                                  |
+									   63 Kb   |                                  | last byte 0x0000_FBFF		64,511	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   64 Kb   |__________________________________| last byte 0x0000_FFFF		65,535	byte mark
+                       0x0001_0000 first byte  |                                  |
+											   |     KERNEL V_MEM_ADDRESS         |
+											   |                                  |
+									   65 Kb   |                                  | last byte 0x0001_03FF		66,559	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+									   66 Kb   |   12 KB aprox at 4th January     | last byte 0x0001_07FF		67,583	byte mark
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+											   |                                  |
+                                               
+											   
+											   
+------------------------------------ 0x0000_0000			0 bytes

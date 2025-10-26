@@ -1,0 +1,33 @@
+; 0x1b4
+db "12345678", 0x0, 0x0     ; 10 byte unique id
+
+; 0x1be         ; Partition 1 -- create one big partition that spans the whole disk (2880 sectors, 1.44mb)
+db 0x80         ; boot indicator flag = on
+
+; start sector
+db 0            ; starting head = 0
+db 0b00000001   ; cyilinder = 0, sector = 1 (2 cylinder high bits, and sector. 00 000001 = high bits db 0x00)
+db 0            ; 7-0 bits of cylinder (insgesamt 9 bits) 
+
+; filesystem type
+db 1            ; filesystem type = fat12
+
+; end sector = 2880th sector (because a floppy disk is 1.44mb)
+db 1            ; ending head = 1
+db 18           ; cyilinder = 79, sector = 18 (2 cylinder high bits, and sector. 00 000001 = high bits db 0x00)
+db 79           ; 7-0 bits of cylinder (insgesamt 9 bits) 
+
+dd 0            ; 32 bit value of number of sectors between MBR and partition
+dd 2880         ; 32 bit value of total number of sectors
+
+; 0x1ce         ; Partition 2
+times 16 db 0
+
+; 0x1de         ; Partition 3
+times 16 db 0
+
+; 0x1ee         ; Parititon 4
+times 16 db 0
+
+; 0x1fe         ; Signature
+dw  0xAA55

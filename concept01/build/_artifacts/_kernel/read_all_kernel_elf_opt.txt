@@ -1,0 +1,123 @@
+ELF Header:
+  Magic:   7f 45 4c 46 01 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF32
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              EXEC (Executable file)
+  Machine:                           Intel 80386
+  Version:                           0x1
+  Entry point address:               0x101e0
+  Start of program headers:          52 (bytes into file)
+  Start of section headers:          23476 (bytes into file)
+  Flags:                             0x0
+  Size of this header:               52 (bytes)
+  Size of program headers:           32 (bytes)
+  Number of program headers:         2
+  Size of section headers:           40 (bytes)
+  Number of section headers:         16
+  Section header string table index: 15
+
+Section Headers:
+  [Nr] Name              Type            Addr     Off    Size   ES Flg Lk Inf Al
+  [ 0]                   NULL            00000000 000000 000000 00      0   0  0
+  [ 1] .text             PROGBITS        00010000 001000 0007c0 00  AX  0   0 16
+  [ 2] .eh_frame         PROGBITS        000107c0 0017c0 0002a8 00   A  0   0  4
+  [ 3] .data             PROGBITS        00011000 002000 000124 00  WA  0   0 32
+  [ 4] .bss              NOBITS          00011140 002124 002780 00  WA  0   0 32
+  [ 5] .comment          PROGBITS        00000000 002124 000011 01  MS  0   0  1
+  [ 6] .debug_aranges    PROGBITS        00000000 002135 000040 00      0   0  1
+  [ 7] .debug_info       PROGBITS        00000000 002175 000feb 00      0   0  1
+  [ 8] .debug_abbrev     PROGBITS        00000000 003160 0003ca 00      0   0  1
+  [ 9] .debug_line       PROGBITS        00000000 00352a 000980 00      0   0  1
+  [10] .debug_str        PROGBITS        00000000 003eaa 00053c 01  MS  0   0  1
+  [11] .debug_loc        PROGBITS        00000000 0043e6 000faf 00      0   0  1
+  [12] .debug_ranges     PROGBITS        00000000 005395 000238 00      0   0  1
+  [13] .symtab           SYMTAB          00000000 0055d0 000380 10     14  16  4
+  [14] .strtab           STRTAB          00000000 005950 0001ca 00      0   0  1
+  [15] .shstrtab         STRTAB          00000000 005b1a 000098 00      0   0  1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  p (processor specific)
+
+There are no section groups in this file.
+
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  LOAD           0x001000 0x00010000 0x00010000 0x00a68 0x00a68 R E 0x1000
+  LOAD           0x002000 0x00011000 0x00011000 0x00124 0x028c0 RW  0x1000
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .text .eh_frame 
+   01     .data .bss 
+
+There is no dynamic section in this file.
+
+There are no relocations in this file.
+
+The decoding of unwind sections for machine type Intel 80386 is not currently supported.
+
+Symbol table '.symtab' contains 56 entries:
+   Num:    Value  Size Type    Bind   Vis      Ndx Name
+     0: 00000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 00010000     0 SECTION LOCAL  DEFAULT    1 
+     2: 000107c0     0 SECTION LOCAL  DEFAULT    2 
+     3: 00011000     0 SECTION LOCAL  DEFAULT    3 
+     4: 00011140     0 SECTION LOCAL  DEFAULT    4 
+     5: 00000000     0 SECTION LOCAL  DEFAULT    5 
+     6: 00000000     0 SECTION LOCAL  DEFAULT    6 
+     7: 00000000     0 SECTION LOCAL  DEFAULT    7 
+     8: 00000000     0 SECTION LOCAL  DEFAULT    8 
+     9: 00000000     0 SECTION LOCAL  DEFAULT    9 
+    10: 00000000     0 SECTION LOCAL  DEFAULT   10 
+    11: 00000000     0 SECTION LOCAL  DEFAULT   11 
+    12: 00000000     0 SECTION LOCAL  DEFAULT   12 
+    13: 00000000     0 FILE    LOCAL  DEFAULT  ABS kernel.c
+    14: 00000000     0 FILE    LOCAL  DEFAULT  ABS int.s
+    15: 00000000     0 FILE    LOCAL  DEFAULT  ABS apic.c
+    16: 00010160     1 FUNC    GLOBAL DEFAULT    1 scrollUp
+    17: 00011000   256 OBJECT  GLOBAL DEFAULT    3 keys_map
+    18: 000100b0   117 FUNC    GLOBAL DEFAULT    1 print_char
+    19: 00010798    40 FUNC    GLOBAL DEFAULT    1 is_APIC_present
+    20: 00010740     0 NOTYPE  GLOBAL DEFAULT    1 irq12
+    21: 00010640    41 FUNC    GLOBAL DEFAULT    1 power
+    22: 00011141     1 OBJECT  GLOBAL DEFAULT    4 APIC_DETECTED
+    23: 0001114c     4 OBJECT  GLOBAL DEFAULT    4 VGA_Y
+    24: 000106f0    60 FUNC    GLOBAL DEFAULT    1 printHexNibble
+    25: 00011160  2048 OBJECT  GLOBAL DEFAULT    4 IDT
+    26: 000106e0    16 FUNC    GLOBAL DEFAULT    1 irq12_handler
+    27: 00011960    10 OBJECT  GLOBAL DEFAULT    4 print_buffer
+    28: 0001196c     4 OBJECT  GLOBAL DEFAULT    4 VGA_ptr
+    29: 00010738     0 NOTYPE  GLOBAL DEFAULT    1 irq1
+    30: 000106b0    40 FUNC    GLOBAL DEFAULT    1 irq1_handler
+    31: 0001111c     1 OBJECT  GLOBAL DEFAULT    3 VGA_font_color
+    32: 00010060    71 FUNC    GLOBAL DEFAULT    1 calc_next_VGA_position
+    33: 00011144     4 OBJECT  GLOBAL DEFAULT    4 first_line
+    34: 000101e0   938 FUNC    GLOBAL DEFAULT    1 _start
+    35: 00010170   106 FUNC    GLOBAL DEFAULT    1 printHexNibbles
+    36: 00010751     0 NOTYPE  GLOBAL DEFAULT    1 remap_PIC
+    37: 00010000    82 FUNC    GLOBAL DEFAULT    1 scroll
+    38: 00011140     1 OBJECT  GLOBAL DEFAULT    4 key_pressed
+    39: 00011148     4 OBJECT  GLOBAL DEFAULT    4 cons_buffer_offset
+    40: 00011124     0 NOTYPE  GLOBAL DEFAULT    4 __bss_start
+    41: 00010748     0 NOTYPE  GLOBAL DEFAULT    1 loadIDT
+    42: 000105c0    67 FUNC    GLOBAL DEFAULT    1 intToASCII
+    43: 00010590    34 FUNC    GLOBAL DEFAULT    1 printASCIIbytes
+    44: 00011150     4 OBJECT  GLOBAL DEFAULT    4 VGA_X
+    45: 00010730     0 NOTYPE  GLOBAL DEFAULT    1 irq0
+    46: 00011124     0 NOTYPE  GLOBAL DEFAULT    3 _edata
+    47: 00010130    36 FUNC    GLOBAL DEFAULT    1 print_string
+    48: 000138c0     0 NOTYPE  GLOBAL DEFAULT    4 _end
+    49: 00010670    47 FUNC    GLOBAL DEFAULT    1 initialize_mem_region
+    50: 00010610    41 FUNC    GLOBAL DEFAULT    1 power_aux
+    51: 00011100    28 OBJECT  GLOBAL DEFAULT    3 APIC_DETECTED_STR
+    52: 00011980  8000 OBJECT  GLOBAL DEFAULT    4 tty_buffer
+    53: 000106a0     8 FUNC    GLOBAL DEFAULT    1 irq0_handler
+    54: 00011120     4 OBJECT  GLOBAL DEFAULT    3 VGA_position
+    55: 00011154     4 OBJECT  GLOBAL DEFAULT    4 VGA_position_offset
+
+No version information found in this file.

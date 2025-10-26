@@ -1,0 +1,90 @@
+
+
+
+
+	*VGA_ptr = (volatile char*)0x000B8000;
+	*VGA_ptr = 0x41;
+	VGA_ptr++;
+	*VGA_ptr = 0x20;
+	asm(
+		"xchg bx, bx;");
+
+
+
+void print_char2();
+{
+	VGA_ptr = (volatile char*)0xB8000;
+
+}
+
+
+
+
+	VGA_ptr = (volatile char*)0xB8000;
+	*VGA_ptr = 0x42;
+	VGA_ptr++;
+	*VGA_ptr = 0x30;
+
+	int absolute_pos = 0;
+	absolute_pos = VGA_X;
+	absolute_pos += VGA_Y * 80;
+	VGA_ptr += absolute_pos;
+	VGA_ptr = character;
+	VGA_ptr++;
+	VGA_ptr = character;
+	
+	
+	
+	
+void hola()
+{
+	asm(
+		"nop;");
+}
+	
+	print_screen(string_test);
+	
+	int b = 0;
+
+	do
+	{
+		VGA = (volatile char*)0xB8000;
+		for (int i = 0; i < 4000; i++)
+		{
+			*VGA = i + b;
+			VGA++;
+			for (int p = 0; p < 2500; p++)
+			{
+				p++;
+				p--;
+			}
+		}
+		b++;
+	} while (1 == 1);
+
+
+
+
+
+
+
+
+
+
+
+
+void print_screen(char * str)
+{
+	char character;
+	int index = 0;
+	do
+	{
+		character = str[index];
+		*VGA = character;
+		VGA++;
+		*VGA = 0x50;
+		VGA++;
+		index++;
+	} while (character != '\0');
+
+}

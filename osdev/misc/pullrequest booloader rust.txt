@@ -1,0 +1,18 @@
+If we do not put a RET at the end of PRINTLN, it will keep looping after printing the return carriage, executing LODSB (incrementing si and di), and printing chars until a \0 is found in the rubbish values in memory after the string indexed; most probably the end of next string written sequentially in memory or any random 0 found out there. The second \0 will exit PRINTLN because the caller is PRINTLN so the RET in print_done will finish PRINTLN, not like the first \0 where the caller is PRINT
+
+Fix Println routine going beyond first string terminator 
+
+println goes beyond the string indexed until a second \0 is found.
+
+
+
+Makes sense.
+
+Awesome. Create a local branch, commit your changes to it, do a git push
+origin your-branch-name, open your fork on GitHub, it asks you if you want
+to create a pull request for your branch. GitHub guides you through the
+rest.
+
+Just a couple of things: make sure your code is based on the latest (no
+merge conflicts) and your tests are green.
+…

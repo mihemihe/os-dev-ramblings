@@ -1,0 +1,163 @@
+
+- NASM Map file ---------------------------------------------------------------
+
+Source file:  stage1.asm
+Output file:  ../build/bootloader/stage1.bin
+
+-- Program origin -------------------------------------------------------------
+
+00007C00
+
+-- Sections (summary) ---------------------------------------------------------
+
+Vstart            Start             Stop              Length    Class     Name
+            7C00              7C00              7DEF  000001EF  progbits  .text
+            7DFE              7DFE              7E00  00000002  progbits  signature
+            7E00              7E00              9200  00001400  progbits  kernel
+
+-- Sections (detailed) --------------------------------------------------------
+
+---- Section .text ------------------------------------------------------------
+
+class:     progbits
+length:                 1EF
+start:                 7C00
+align:     not defined
+follows:   not defined
+vstart:                7C00
+valign:    not defined
+vfollows:  not defined
+
+---- Section signature --------------------------------------------------------
+
+class:     progbits
+length:                   2
+start:                 7DFE
+align:     not defined
+follows:   not defined
+vstart:                7DFE
+valign:    not defined
+vfollows:  not defined
+
+---- Section kernel -----------------------------------------------------------
+
+class:     progbits
+length:                1400
+start:                 7E00
+align:     not defined
+follows:   not defined
+vstart:                7E00
+valign:    not defined
+vfollows:  not defined
+
+-- Symbols --------------------------------------------------------------------
+
+---- No Section ---------------------------------------------------------------
+
+Value     Name
+00000008  CODE_SEG
+00000010  DATA_SEG
+000000A0  LINE_WIDTH
+000B8000  VIDEO_MEMORY
+0000000F  VGA_TEXT_PALETTE
+00003000  HEAP_LOCATION_PTR
+00010000  KERNEL_ADDRESS
+
+
+---- Section .text ------------------------------------------------------------
+
+Real              Virtual           Name
+            7C00              7C00  playground
+            7C02              7C02  bypass_playground
+            7C88              7C88  print_real
+            7C8D              7C8D  print_real_loop
+            7C96              7C96  print_real_finish
+            7C99              7C99  print_real_newLine
+            7CA8              7CA8  wait_1_second
+            7CB7              7CB7  wait_3_second
+            7CC6              7CC6  BOOT_FOUND
+            7CDB              7CDB  WELCOME_MSG
+            7CF2              7CF2  QUERY_RAM
+            7D09              7D09  MEMORY_FREE
+            7D2E              7D2E  INT_ENABLED
+            7D40              7D40  RESET_REGISTERS
+            7D71              7D71  STACK_SET
+            7DB1              7DB1  COPY_FLOPPY
+            7DDD              7DDD  JUMPING
+
+---- Section kernel -----------------------------------------------------------
+
+Real              Virtual           Name
+            7E23              7E23  gate20_isenabled
+            7E98              7E98  ax_to_TTY
+            7E9B              7E9B  ax_to_TTY.loop
+            7EAD              7EAD  ax_to_TTY.loop_print
+            7EB8              7EB8  check_a20enabled
+            7EE2              7EE2  check_a20enabled.enabled
+            7EE8              7EE8  check_a20enabled.disabled
+            7EF3              7EF3  flush_screen_real
+            7F09              7F09  gdt_start
+            7F09              7F09  gdt_null
+            7F11              7F11  gdt_code
+            7F19              7F19  gdt_data
+            7F21              7F21  gdt_end
+            7F21              7F21  gdt_descriptor
+            7F27              7F27  JUMPING_SUCCEED
+            7F36              7F36  STRING_KERNEL
+            7F65              7F65  temp_gate
+            7F6E              7F6E  temp_gate2
+            7F76              7F76  b32
+            7F97              7F97  canary_loop
+            7FD6              7FD6  copy_memory
+            7FF0              7FF0  print32
+            7FF1              7FF1  print32.loop
+            8029              8029  print32.no_new_line
+            8057              8057  print32.finish
+            8059              8059  reset_heap
+            806D              806D  find_ELF
+            8072              8072  find_ELF.loop
+            809E              809E  find_ELF.not_found
+            80A4              80A4  parse_ELF_header
+            816B              816B  parse_ELF_LOAD_segments
+            81A6              81A6  parse_ELF_LOAD_segments.loop
+            81F6              81F6  parse_ELF_LOAD_segments.not_LOAD_type
+            8205              8205  load_kernel_memory
+            820A              820A  load_kernel_memory.loop
+            8274              8274  load_kernel_memory.bss_loop
+            82AC              82AC  LINE01
+            82FC              82FC  LINE02
+            834C              834C  LINE03
+            839C              839C  LINE04
+            83EC              83EC  LINE05
+            843C              843C  LINE06
+            848C              848C  LINEXX
+            84DD              84DD  WELCOME
+            84FC              84FC  PE_ENABLED
+            8546              8546  VGA_INFO
+            857F              857F  VGA_X
+            8580              8580  VGA_Y
+            8581              8581  BASE_HEAP_PTR
+            8585              8585  TOP_HEAP_PTR
+            8589              8589  ELF_POSITION
+            858D              858D  CHARACTER_WITH_TERMINATOR
+            858F              858F  LOAD_SECTIONS_PARSED_COUNT
+            8591              8591  LAST_MEMORY_POSITION
+            8595              8595  ELFID_CLASS_BYTE
+            8596              8596  ELFID_DATA_BYTE
+            8597              8597  ELFID_VERSION_BYTE
+            8598              8598  ELF_TYPE_WORD
+            859A              859A  ELF_MACHINE_WORD
+            859C              859C  ELF_VERSION_DWORD
+            85A0              85A0  ELF_ENTRY_DWORD
+            85A4              85A4  ELF_PRGHEAD_DWORD
+            85A8              85A8  ELF_SECHEAD_DWORD
+            85AC              85AC  ELF_FLAGS_DW
+            85B0              85B0  ELF_THISHEAD_SIZE_W
+            85B2              85B2  ELF_PROGHEAD_ENTRY_SIZE_W
+            85B4              85B4  ELF_PROGHEAD_COUNT_W
+            85B6              85B6  ELF_SECTHEAD_ENTRY_SIZE_W
+            85B8              85B8  ELF_SECTHEAD_COUNT_W
+            85BA              85BA  ELF_SECTHEADER_TBL_INDEX_W
+            85BC              85BC  PROGRAM_HEADERS_ARRAY_PTR
+            85C0              85C0  PROGRAM_HEADERS_ARRAY_LENGHT
+

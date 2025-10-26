@@ -1,0 +1,40 @@
+Steps:
+Define a location for the heap (NASM) DONE 
+Allocate a pointer to the heap (NASM) DONE
+Point the new heap location to the heap pointer DONE
+Save the ELF file headers (fixed size. Space allocated via NASM before runtime) DONE
+Allocate pointer to location of array to save Progam Headers section (NASM) 32 bits DONE
+Allocate pointer to size of Progam Headers array (NASM) 32 bits DONE 
+Dynamically allocate an array of 10 elements for program headers in the heap (move top_heap)
+	Size of this array is ELF_PROGHEAD_ENTRY_SIZE_W * 10
+
+function copy_program_headers_type_load
+
+loop program_haeaders_count times
+	set array position to 0
+	save the type of loop_counter * program_header_entry_size
+	check if it is load
+	if it is load >>>
+		copy the header to the array, n position
+		increase n position
+	if not >>>>
+		loop
+
+
+
+
+############## To research: #########################
+
+Why -Ttext changes the VMA (this is ok), but also the physical offset of the text file section in the file when under 0x1000
+if actually takes the last 0xXXX for physical offset, and sets the VMA offset to the value set
+example:
+
+-Ttext=0x00001234
+Addr = 0x1234
+Off  = 0x0234
+
+-Ttext=0x00050000
+Addr = 0x50000
+Off  =  0x1000
+
+Probably it is the default linker script the one that estipulates this.

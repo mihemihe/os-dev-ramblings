@@ -1,0 +1,630 @@
+    1  nautilus
+    2  ls
+    3  cd 
+    4  cd ..
+    5  ls
+    6  cd home
+    7  ls
+    8  cd ..
+    9  sudo passwd root
+   10  export
+   11  cd SHELL
+   12  SHELL
+   13  clear
+   14  ls
+   15  cd opt/
+   16  ls
+   17  cd cross/
+   18  ls
+   19  export PREFILX="$HOME/opt/CROSS"
+   20  export 
+   21  export PREFIX="$HOME/opt/CROSS"
+   22  cd PREFIX
+   23  export -n PREFILX 
+   24  export
+   25  clear
+   26  export TARGET=i686-elf
+   27  export PATH="$PREFIX/bin:$PATH"
+   28  export
+   29  nautilus
+   30  cls
+   31  echo
+   32  echo hola
+   33  export
+   34  cd $HOME
+   35  ls
+   36  cd ..
+   37  ls
+   38  cd root/
+   39  ls
+   40  cd ..
+   41  export
+   42  gcc
+   43  which gcc
+   44  clear 
+   45  cd opt
+   46  ls
+   47  cd cross/cross-
+   48  ls
+   49  cd cross/
+   50  ls
+   51  cd cross-gcc/
+   52  ls
+   53  cd gcc-8.2.0/
+   54  ls
+   55  cd ..
+   56  cls
+   57  ls
+   58  clear
+   59  cd ..
+   60  ls
+   61  cd cross-binutils/
+   62  ls
+   63  cd binutils-2.31/
+   64  ls
+   65  configure
+   66  cd configure
+   67  nautilus
+   68  file *
+   69  dir 
+   70  ls *
+   71  file *
+   72  list
+   73  dir
+   74  ls
+   75  file *
+   76  clera
+   77  clear
+   78  cd $HOME/opt
+   79  cd $HOME/src
+   80  cd $HOME
+   81  mkdir src
+   82  cd src/
+   83  nautilus
+   84  clear 
+   85  ls
+   86  cd binutils-2.31/
+   87  ls
+   88  clear
+   89  mkdir build-binutils
+   90  cd build-binutils/
+   91  ls
+   92  clear
+   93  ../configure 
+   94  nautilus
+   95  clear
+   96  ls
+   97  ../binutils-x.y.z/configure --target=$TARGET --prefix="$PREFIX" --with-sysroot --disable-nls --disable-werror
+   98  ../configure --target=$TARGET --prefix="$PREFIX" --with-sysroot --disable-nls --disable-werror
+   99  ls
+  100  make
+  101  c
+  102  ls
+  103  which ld
+  104  cd..
+  105  cd ..
+  106  ls
+  107  cd ..
+  108  ls
+  109  cd ..
+  110  ls 
+  111  cd ..
+  112  cd root/
+  113  sl
+  114  ls
+  115  cd opt
+  116  make install
+  117  ls
+  118  cd src/
+  119  ls
+  120  cd binutils-2.31/
+  121  ls
+  122  cd build-binutils/
+  123  ls
+  124  ls make
+  125  clear 
+  126  make install
+  127  ld
+  128  which ld
+  129  cd ..c
+  130  d ..
+  131  cd ..
+  132  ls
+  133  cd ..
+  134  ls
+  135  cd ..
+  136  ls
+  137  cd opt/
+  138  ls
+  139  cd CROSS/
+  140  ls
+  141  cd bin/
+  142  ld
+  143  ld -v
+  144  clera
+  145  clear
+  146  ls
+  147  i686-elf-ld
+  148  i686-elf-ld -v
+  149  ccd ..
+  150  cls
+  151  clera
+  152  clear
+  153  cd ..
+  154  cd ..c
+  155  d ..
+  156  cd ..
+  157  cd ..cd 
+  158  cd..
+  159  ls
+  160  clear
+  161  ls
+  162  cd src/
+  163  ls
+  164  which as
+  165  as
+  166  as -v
+  167  clear 
+  168  export
+  169  cd /root/opt/CROSS/bin/
+  170  ls
+  171  which -- $TARGET-as || echo $TARGET-as is not in the PATH
+  172  ls
+  173  cd ..
+  174  ls
+  175  cd %HOME/src
+  176  cd $HOME/src
+  177  ls
+  178  clear
+  179  ls
+  180  cd gcc-8.2.0/
+  181  mkdir build-gcc
+  182  cd build-gcc/
+  183  ../gcc-x.y.z/configure --target=$TARGET --prefix="$PREFIX" --disable-nls --enable-languages=c,c++ --without-headers
+  184  lsa
+  185  ls
+  186  ../configure --target=$TARGET --prefix="$PREFIX" --disable-nls --enable-languages=c,c++ --without-headers
+  187  apt-cache search gmp
+  188  apt-cache search libgmp
+  189  clera
+  190  apt-cache search libgmpclear
+  191  clear
+  192  apt-cache search libgmp
+  193  apt-get install libgmp-dev 
+  194  ../gcc-x.y.z/configure --target=$TARGET --prefix="$PREFIX" --disable-nls --enable-languages=c,c++ --without-headers
+  195  ../configure --target=$TARGET --prefix="$PREFIX" --disable-nls --enable-languages=c,c++ --without-headers
+  196  cd..
+  197  cd ..
+  198  apt-get install libmpc-dev
+  199  ../configure --target=$TARGET --prefix="$PREFIX" --disable-nls --enable-languages=c,c++ --without-headers
+  200  clear
+  201  ../configure --target=$TARGET --prefix="$PREFIX" --disable-nls --enable-languages=c,c++ --without-headers
+  202  cd build-gcc/
+  203  clear
+  204  ../configure --target=$TARGET --prefix="$PREFIX" --disable-nls --enable-languages=c,c++ --without-headers
+  205  ls
+  206  ../configure --target=$TARGET --prefix="$PREFIX" --disable-nls --enable-languages=c,c++ --without-headers
+  207  ls
+  208  cd config.status
+  209  file *
+  210  clear
+  211  dir
+  212  file *
+  213  clear
+  214  bash -c "$(wget -qO- https://git.io/vQgMr)"
+  215  file *
+  216  echo $SHELL
+  217  xprop
+  218  xprop -v
+  219  ps
+  220  ps aux
+  221  clear
+  222  file *
+  223  clear
+  224  file *
+  225  clearl
+  226  ls
+  227  clear
+  228  ls
+  229  echo $TERM
+  230  clera
+  231  clear
+  232  ls
+  233  clear 
+  234  make all-gcc
+  235  apt-get libisl-dev
+  236  apt-get install libisl-dev
+  237  apt autoremove
+  238  apt-get libisl-dev
+  239  apt-get install libisl-dev
+  240* apt-get install libisl-dev=[3~
+  241  apt-cache policy libisl-dev
+  242  apt-get install libisl-dev=0.18
+  243  apt-get install libisl-dev=0.18-1
+  244  make
+  245  make all-gcc
+  246  apt-cache policy libisl-dev
+  247  make all-gcc
+  248  ld --version
+  249  make
+  250  ../configure --target=$TARGET --prefix="$PREFIX" --disable-nls --enable-languages=c,c++ --without-headers
+  251  make
+  252  make all-gcc
+  253  export
+  254  ../configure --target=$TARGET --prefix="$PREFIX" --disable-nls --enable-languages=c,c++ --without-headers
+  255  make all-gcc
+  256  cd /home/
+  257  cd mihe/
+  258  cd Downloads/
+  259  ls
+  260  cd isl-0.18/
+  261  ls
+  262  cd build-isl/
+  263  configure
+  264  ../configure
+  265  make && make install
+  266  make
+  267  cls
+  268  clear
+  269  make
+  270  ../configure
+  271  clear 
+  272  make
+  273  make install
+  274  cd $HOME
+  275  cd src/gcc-8.2.0/build-gcc/
+  276  ../configure --target=$TARGET --prefix="$PREFIX" --disable-nls --enable-languages=c,c++ --without-headers
+  277  make all-gcc
+  278  esport
+  279  export
+  280  echo $LD_LIBRARY_PATH
+  281  echo %LD_LIBRARY_PATH
+  282  echo %LD_LIBRARY_PATH%
+  283  clear
+  284  export
+  285  $SHELL
+  286  ../configure --target=$TARGET --prefix="$PREFIX" --disable-nls --enable-languages=c,c++ --without-headers
+  287  make all-gcc
+  288  echo $LD_LIBRARY_PATH
+  289  export
+  290  export LD_LIBRARY_PATH=/usr/local/lib
+  291  ../configure --target=$TARGET --prefix="$PREFIX" --disable-nls --enable-languages=c,c++ --without-headers
+  292  make all-gcc
+  293  clear 
+  294  make all-target-libgcc
+  295  make install-gcc
+  296  make install-libgcc
+  297  make install-target-libgcc
+  298  clear
+  299  $HOME/opt/CROSS/bin/$TARGET-gcc --version
+  300  cd /home/mihe/code_samples/
+  301  $HOME/opt/CROSS/bin/$TARGET-gcc -dumpmachine
+  302  $HOME/opt/CROSS/bin/$TARGET-gcc test01.c -o test01.o
+  303  ls
+  304  $HOME/opt/CROSS/bin/$TARGET-cpp
+  305  $HOME/opt/CROSS/bin/$TARGET-cpp --version
+  306  $HOME/opt/CROSS/bin/$TARGET-cpp test01.c > test01.i
+  307  ls
+  308  open -e test01.i
+  309  open -t test01.i
+  310  open test01.i
+  311  $HOME/opt/CROSS/bin/$TARGET-gcc test01.c -o test01.o
+  312  $HOME/opt/CROSS/bin/$TARGET-gcc -S test01.i
+  313  $HOME/opt/CROSS/bin/$TARGET-gcc -S test01.i -M Intel
+  314  $HOME/opt/CROSS/bin/$TARGET-gcc -M Intel -S test01.i 
+  315  $HOME/opt/CROSS/bin/$TARGET-gcc -S test01.i 
+  316  $HOME/opt/CROSS/bin/$TARGET-gcc -S test01.i -nasm=intel
+  317  $HOME/opt/CROSS/bin/$TARGET-gcc -S test01.i -masm=intel
+  318  $HOME/opt/CROSS/bin/$TARGET-gcc test01.c -o test01.o
+  319  $HOME/opt/CROSS/bls
+  320  ls
+  321  rm test01.i
+  322  rm test01.s
+  323  clear
+  324  $HOME/opt/CROSS/bin/$TARGET-cpp test01.c > test01.i
+  325  $HOME/opt/CROSS/bin/$TARGET-gcc -S test01.i
+  326  ls
+  327* 
+  328  $HOME/opt/CROSS/bin/$TARGET-as -o test01.o test01.s
+  329  objdump -d test01.o
+  330  nm test01.o
+  331  readelf -all test01.o
+  332  objdump test01.o
+  333  clear
+  334  objdump test01.o
+  335  xxd test01.o
+  336  $HOME/opt/CROSS/bin/$TARGET-ld test01 test01.o
+  337  $HOME/opt/CROSS/bin/$TARGET-ld -o test01 test01.o
+  338  clear
+  339  $HOME/opt/CROSS/bin/$TARGET-cpp test01.c > test01.i
+  340  $HOME/opt/CROSS/bin/$TARGET-gcc -S test01.i -masm=intel
+  341  $HOME/opt/CROSS/bin/$TARGET-as -o test01.o test01.s
+  342  $HOME/opt/CROSS/bin/$TARGET-ld -o test01 test01.o
+  343  $HOME/opt/CROSS/bin/$TARGET-cpp test01.c > test01.i
+  344  $HOME/opt/CROSS/bin/$TARGET-gcc -S test01.i -masm=intel
+  345  $HOME/opt/CROSS/bin/$TARGET-cpp test01.c > test01.i
+  346  $HOME/opt/CROSS/bin/$TARGET-gcc -S test01.i -masm=intel
+  347  $HOME/opt/CROSS/bin/$TARGET-cpp test01.c > test01.i
+  348  $HOME/opt/CROSS/bin/$TARGET-gcc -S test01.i -masm=intel
+  349  $HOME/opt/CROSS/bin/$TARGET-cpp test01.c > test01.i
+  350  $HOME/opt/CROSS/bin/$TARGET-gcc -S test01.i -masm=intel
+  351  $HOME/opt/CROSS/bin/$TARGET-cpp test01.c > test01.i
+  352  $HOME/opt/CROSS/bin/$TARGET-gcc -S test01.i -masm=intel
+  353  $HOME/opt/CROSS/bin/$TARGET-as -o test01.o test01.s
+  354  $HOME/opt/CROSS/bin/$TARGET-ld -o test01 test01.o
+  355  $HOME/opt/CROSS/bin/$TARGET-gcc -c test01.c -o test01-onestep.o -std=gnu99 -ffreestanding -O2 -Wall -Wextra
+  356  $HOME/opt/CROSS/bin/$TARGET-gcc -S test01.i -masm=intel -fverbose-asm
+  357  clear
+  358  ls
+  359  cd ..
+  360  ls
+  361  mkdir monkos
+  362  export
+  363  clear
+  364  ls
+  365  cd monkos/
+  366  ls
+  367  cd ..
+  368  rd monkos
+  369  rf monkos
+  370  cd ..
+  371  sl
+  372  cd ..
+  373  ls
+  374  cd root/
+  375  ls
+  376  cd Tests/
+  377  ls
+  378  cd MonkOS-master/
+  379  ls
+  380  clear
+  381  make
+  382  apt-get install nasm
+  383  nasm
+  384  clear
+  385  make
+  386  ls
+  387  cd build/
+  388  ls
+  389  cd boot/
+  390  ls
+  391  man mkadir
+  392  man mkdir
+  393  ls
+  394  mkdir hola
+  395  mkdir hola -p
+  396  rm hola
+  397  rmdir hola
+  398  ls
+  399  cd $HOME
+  400  cd /
+  401  ls
+  402  cd home/
+  403  cd mihe/
+  404  cd 
+  405  ls
+  406  cd //home/
+  407  cd /home/
+  408  ls
+  409  cd m
+  410  cd mihe/
+  411  ls
+  412  cd Dropbox/
+  413  ls
+  414  cd LinuxShare/
+  415  ls
+  416  clear
+  417  ls
+  418  cd concept01/
+  419  ls
+  420  cd bootloader/
+  421  ls
+  422  clear
+  423  make
+  424  ls
+  425  cd ..
+  426  ;s
+  427  ls
+  428  cd bootloader/
+  429  ls
+  430  clear
+  431  make
+  432  ls
+  433  cd ..
+  434  ls
+  435  cd build/
+  436  ls
+  437  cmake
+  438  cd ..
+  439  ls
+  440  cd bootloader/
+  441  ls
+  442  make
+  443  make all
+  444  make lesss
+  445  make clean
+  446  make install
+  447  nasm
+  448  ls
+  449  nasm -h
+  450  clear
+  451  nasm -h
+  452  nasm -Wfoo
+  453  nasm -Wfoo -f bin stage1.asm -o stage1.bin
+  454  ls
+  455  cd ..
+  456  ls
+  457  rm build
+  458  rmdir build
+  459  rmdir build -r
+  460  rm -r build/
+  461  ls
+  462  cd bootloader/
+  463  ls
+  464  make
+  465  make all
+  466  ls
+  467  nasm  -f bin stage1.asm -o stage1.bin
+  468  clear
+  469  make
+  470  clear
+  471  make
+  472  clear
+  473  make
+  474  clear
+  475  make
+  476  make all
+  477  make
+  478  clear
+  479  make
+  480  clear
+  481  make
+  482  make all
+  483  make stage1.bin
+  484  clear
+  485  make
+  486  ls
+  487  clear
+  488  ls
+  489  cd ..
+  490  ls
+  491  rmdir -r build/
+  492  rm -r build/
+  493  cd bootloader/
+  494  make
+  495  rm -r build/
+  496  cd..
+  497  rm -r build/
+  498  cd ..
+  499  rm -r build/
+  500  clear
+  501  make
+  502  cd ..
+  503  ls
+  504  cd co
+  505  cd concept01/
+  506  ls
+  507  cd bootloader/
+  508  ls
+  509  clear
+  510  make
+  511  clera
+  512  clear
+  513  make
+  514  rm /?
+  515  rm /h
+  516  rm -h
+  517  rm --help
+  518  clear
+  519  ls
+  520  clear
+  521  make
+  522  clear
+  523  make
+  524  make clean
+  525  make mkdir
+  526  make clean
+  527  make stage1.bin
+  528  make
+  529  clear
+  530  make
+  531  clear
+  532  make
+  533  clear
+  534  make
+  535  clear
+  536  set
+  537  clear
+  538  set
+  539  export
+  540  clear
+  541  export
+  542  $TARGET
+  543  ls
+  544  cd ..
+  545  ls
+  546  cd kernel/
+  547  ls
+  548  clear
+  549  $HOME/opt/CROSS/bin/$TARGET-gcc -c kernel.c -o kernel.o -std=gnu99 -ffreestanding -O0 -Wall -Wextra
+  550  objdump kernel.o
+  551  clear
+  552  readelf -all kernel.o
+  553  clear
+  554  readelf -all kernel.o
+  555  reset
+  556  readelf -all kernel.o
+  557  reset
+  558  readelf -all kernel.o
+  559  reset
+  560  objcopy -O binary kernel.o kernel.b
+  561  objdump -d -M Intel kernel.b
+  562  objdump -d kernel.b
+  563  hexdump -C kernel.b
+  564  nm kernel.o
+  565  objdump kernel.b
+  566  objdump -d kernel.b
+  567  objdump -d kernel.o
+  568  clear
+  569  objdump -d kernel.o
+  570  hexdump -C kernel.o
+  571  hexdump -C kernel.b
+  572  nm kernel.o
+  573  nm kernel.b
+  574  ls
+  575  clear
+  576  reset
+  577  $HOME/opt/CROSS/bin/$TARGET-gcc -S kernel.c -o kernel.o -std=gnu99 -ffreestanding -O0 -Wall -Wextra
+  578  nm kernel.o
+  579  hexdump -C kernel.o
+  580  readelf -all kernel.o
+  581  objdump -d kernel.o
+  582  objdump -d -M Intel kernel.o
+  583  cat .bash_history
+  584  history
+  585  $HOME/opt/CROSS/bin/$TARGET-gcc -c kernel.c -o kernel.o -std=gnu99 -ffreestanding -O0 -Wall -Wextra
+  586  objdump -d -M Intel kernel.intel
+  587  objdump -d -M Intel kernel.o
+  588  $HOME/opt/CROSS/bin/$TARGET-gcc -c kernel.c -o kernel.o -std=gnu99 -ffreestanding -O0 -Wall -Wextra
+  589  objdump -d -M Intel kernel.o
+  590  objdump -d  kernel.o
+  591  objdump -d kernel.o -M Intel
+  592  objdump -d kernel.o -M intel
+  593  objcopy -O binary kernel.o kernel.b
+  594  history
+  595  hexdump -h
+  596  man hexdump
+  597  hexdump -C kernel.b
+  598  objdump -d kernel.o -M intel
+  599  objdump -d kernel.b
+  600  objdump -d kernel.o
+  601  hexdump -C kernel.b
+  602  objcopy -O binary kernel.o kernel.b -j .text
+  603  objdump -d kernel.o
+  604  hexdump -C kernel.b
+  605  history
+  606  hexdump -C kernel.b
+  607  objdump -d kernel.o
+  608  $HOME/opt/CROSS/bin/$TARGET-gcc -m32 -c kernel.c -o kernel.o -std=gnu99 -ffreestanding -O0 -Wall -Wextra
+  609  objcopy -O binary kernel.o kernel.b -j .text
+  610  $HOME/opt/CROSS/bin/$TARGET-gcc -m32 -c kernel.c -o kernel.o -std=gnu99 -ffreestanding -O0 -Wall -Wextra
+  611  objcopy -O binary kernel.o kernel.b -j .text
+  612  $HOME/opt/CROSS/bin/$TARGET-gcc -m32 -c kernel.c -o kernel.o -std=gnu99 -ffreestanding -O0 -Wall -Wextra
+  613  clear
+  614  $HOME/opt/CROSS/bin/$TARGET-gcc -m32 -c kernel.c -o kernel.o -std=gnu99 -ffreestanding -O0 -Wall -Wextra
+  615  $HOME/opt/CROSS/bin/$TARGET-gcc -m32 -c kernel.c -o kernel.o -std=gnu99 -ffreestanding -O0 -Wall -Wextra -masm=intel
+  616  history
+  617  $HOME/opt/CROSS/bin/$TARGET-gcc -m32 -c kernel.c -o kernel.o -std=gnu99 -ffreestanding -O0 -Wall -Wextra -masm=intel
+  618  objcopy -O binary kernel.o kernel.b -j .text
+  619  objdump -d kernel.o
+  620  objdump -d kernel.o -M intel
+  621  hexdump -C kernel.b
+  622  $HOME/opt/CROSS/bin/$TARGET-gcc -m32 -c kernel.c -o kernel.o -std=gnu99 -ffreestanding -O0 -Wall -Wextra -masm=intel
+  623  objdump -d kernel.o -M intel
+  624  objcopy -O binary kernel.o kernel.b -j .text
+  625  hexdump -C kernel.b
+  626  $HOME/opt/CROSS/bin/$TARGET-gcc -m32 -c kernel.c -o kernel.o -std=gnu99 -ffreestanding -O0 -Wall -Wextra -masm=intel
+  627  lscpu
+  628  reset
+  629  history
+  630  history > history.txt

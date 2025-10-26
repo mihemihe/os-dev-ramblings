@@ -1,0 +1,65 @@
+
+- NASM Map file ---------------------------------------------------------------
+
+Source file:  D:\miheOS\images\sections.asm
+Output file:  D:\miheOS\images\sections.bin
+
+-- Program origin -------------------------------------------------------------
+
+00007C00
+
+-- Sections (summary) ---------------------------------------------------------
+
+Vstart            Start             Stop              Length    Class     Name
+            7C00              7C00              7C19  00000019  progbits  .text
+            7DFE              7DFE              7E00  00000002  progbits  signature
+            1000              7E00              7E14  00000014  progbits  stage2
+
+-- Sections (detailed) --------------------------------------------------------
+
+---- Section .text ------------------------------------------------------------
+
+class:     progbits
+length:                  19
+start:                 7C00
+align:     not defined
+follows:   not defined
+vstart:                7C00
+valign:    not defined
+vfollows:  not defined
+
+---- Section signature --------------------------------------------------------
+
+class:     progbits
+length:                   2
+start:                 7DFE
+align:     not defined
+follows:   not defined
+vstart:                7DFE
+valign:    not defined
+vfollows:  not defined
+
+---- Section stage2 -----------------------------------------------------------
+
+class:     progbits
+length:                  14
+start:                 7E00
+align:                    4
+follows:   not defined
+vstart:                1000
+valign:    not defined
+vfollows:  not defined
+
+-- Symbols --------------------------------------------------------------------
+
+---- Section .text ------------------------------------------------------------
+
+Real              Virtual           Name
+            7C0F              7C0F  testing
+            7C18              7C18  MESSAGE
+
+---- Section stage2 -----------------------------------------------------------
+
+Real              Virtual           Name
+            7E13              1013  MESSAGE2
+

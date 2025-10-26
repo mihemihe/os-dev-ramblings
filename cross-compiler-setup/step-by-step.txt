@@ -1,0 +1,94 @@
+sudo apt install g++
+sudo apt install make
+sudo apt install bison 
+sudo apt-get install libgmp3-dev
+sudo apt install flex
+sudo apt-get install libmpfr-dev
+sudo apt-get install mpc
+sudo apt-get install texinfo
+sudo apt-get install libcloog-isl-dev
+sudo apt-get install libisl-dev
+
+sudo apt-get install libmpc-dev was also required, configure for GCC was complainging of MPC library version  . .
+
+GMP: GNU Multiple Precision Arithmetic Library
+MPFR: GNU Multiple-precision floating-point rounding library
+MPC: GNU Multiple-precision C library
+ELF: Executable and Linkable Format library
+PPL: Parma Polyhedra Library (optional, for memory optimizations
+cloog
+isl
+
+Creating it in opt/cross (for single user only)
+
+remember the redzone!, but only for x86_64
+
+libisl not found :-( .15 ==>  export LD_LIBRARY_PATH=/usr/local/lib
+
+ready !!!! this is the workflow !!!
+$HOME/opt/CROSS/bin/$TARGET-cpp test01.c > test01.i      - Output with preprocessing
+$HOME/opt/CROSS/bin/$TARGET-gcc -S test01.i -masm=intel  - Output in assembly language
+$HOME/opt/CROSS/bin/$TARGET-as -o test01.o test01.s      - Output in machine code, ELF 
+$HOME/opt/CROSS/bin/$TARGET-ld -o test01 test01.o        - Output in machine code, ELF, + other files
+in one step
+
+$HOME/opt/CROSS/bin/$TARGET-gcc -c test01.c -o test01-onestep.o -std=gnu99 -ffreestanding -O2 -Wall -Wextra
+
+$TARGET-gcc -S test01.i -masm=intel -fverbose-asm , to incluide a lot of info including variable names in assembly
+
+
+
+
+objdump -d kernel.o
+hexdump -C kernel.b
+nm kernel.o
+objcopy -O binary kernel.o kernel.b
+
+
+this is the correct secuence, but I only get the text area:
+$HOME/opt/CROSS/bin/$TARGET-gcc -c kernel.c -o kernel.o -std=gnu99 -ffreestanding -O0 -Wall -Wextra
+objcopy -O binary kernel.o kernel.b -j .text
+objdump -d kernel.o
+hexdump -C kernel.b
+
+is m32 really required when compiling ?
+-masm=intel important!!!!!
+
+
+objdump -s -j .rodata kernel.o
+objdump -s  kernel.o
+
+
+
+linker notes:
+
+oot@OSDEV:/home/mihe/Dropbox/LinuxShare/concept01/build/kernel# $HOME/opt/CROSS/bin/$TARGET-ld -o concept01.sys ../build/kernel/kernel.o -nostdlib -m elf_i386
+
+
+
+cat ./build/bootloader/stage1.bin ./build/kernel/kernel.elf > ./build/kernel.img2
+
+dd if=/dev/zero bs=512 count=2880 >> build/kernel.img
+
+dd conv=notrunc if=./build/kernel.img of=./build/kernel.img2 (this includes on file in the other)
+dd if=/dev/zero bs=512 count=2880 > ./build/kernel.img2 (this creates an empty floppy)
+
+i686-elf-ld: warning: cannot find entry symbol _start; defaulting to 0000000008048074
+
+
+-L /root/opt/CROSS/lib/gcc/i686-elf/8.2.0/ -lgcc
+
+
+
+1 byte (8 bit): byte, DB, RESB
+2 bytes (16 bit): word, DW, RESW
+4 bytes (32 bit): dword, DD, RESD
+8 bytes (64 bit): qword, DQ, RESQ
+10 bytes (80 bit): tword, DT, REST
+16 bytes (128 bit): oword, DO, RESO, DDQ, RESDQ
+32 bytes (256 bit): yword, DY, RESY
+64 bytes (512 bit): zword, DZ, RESZ
+
+
+readelf ./build/kernel/kernel.elf -all > ./build/_artifacts/_kernel/read_all_kernel_elf.txt
+

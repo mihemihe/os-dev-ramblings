@@ -1,0 +1,26 @@
+IDT must be aligned to 8 bytes for performance
+IDT contains up to 256 8-bytes descriptors, 2 KB
+Empty descriptors must have the present flag to 0
+
+IDTR register, 48 bits, 0-15 IDT Limit, 16-47 IDT Address Base
+
+IDT gate descriptors can be TASK, INTERRUPT or TRAP
+
+Interrupt gate structure: (8 bytes each)
+
+0-4 Bytes:
+	0-15 		[[[ Offset first 16 bits... 
+	16-31		Segment Selector
+5-8 bytes:
+	0-4			Reserved
+	5-7			000
+	8-12		011D0 (where D 1= 32 bits, 0 = 16 bits)
+	13-14		DPL (Descriptor Privilege Level)
+	15			Segment present flag
+	16-31		... Offset second 16 bits ]]]
+	
+	
+	
+	
+	
+sizeof is done at compile time

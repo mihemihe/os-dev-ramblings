@@ -1,0 +1,118 @@
+
+- NASM Map file ---------------------------------------------------------------
+
+Source file:  D:\miheOS\images\complete.asm
+Output file:  D:\miheOS\images\complete.bin
+
+-- Program origin -------------------------------------------------------------
+
+00007C00
+
+-- Sections (summary) ---------------------------------------------------------
+
+Vstart            Start             Stop              Length    Class     Name
+            7C00              7C00              7DF0  000001F0  progbits  .text
+            7DFE              7DFE              7E00  00000002  progbits  signature
+            7E00              7E00              9D3F  00001F3F  progbits  kernel
+
+-- Sections (detailed) --------------------------------------------------------
+
+---- Section .text ------------------------------------------------------------
+
+class:     progbits
+length:                 1F0
+start:                 7C00
+align:     not defined
+follows:   not defined
+vstart:                7C00
+valign:    not defined
+vfollows:  not defined
+
+---- Section signature --------------------------------------------------------
+
+class:     progbits
+length:                   2
+start:                 7DFE
+align:     not defined
+follows:   not defined
+vstart:                7DFE
+valign:    not defined
+vfollows:  not defined
+
+---- Section kernel -----------------------------------------------------------
+
+class:     progbits
+length:                1F3F
+start:                 7E00
+align:     not defined
+follows:   not defined
+vstart:                7E00
+valign:    not defined
+vfollows:  not defined
+
+-- Symbols --------------------------------------------------------------------
+
+---- No Section ---------------------------------------------------------------
+
+Value     Name
+00000008  CODE_SEG
+00000010  DATA_SEG
+000000A0  LINE_WIDTH
+000B8000  VIDEO_MEMORY
+0000005B  WHITE_ON_BLACK
+
+
+---- Section .text ------------------------------------------------------------
+
+Real              Virtual           Name
+            7C00              7C00  playground
+            7C02              7C02  bypass_playground
+            7C88              7C88  print_real
+            7C8D              7C8D  print_real_loop
+            7C99              7C99  print_real_finish
+            7C9C              7C9C  print_real_newLine
+            7CAB              7CAB  wait_1_second
+            7CBA              7CBA  wait_3_second
+            7CC9              7CC9  BOOT_FOUND
+            7CDC              7CDC  WELCOME_MSG
+            7CF3              7CF3  QUERY_RAM
+            7D0A              7D0A  MEMORY_FREE
+            7D2F              7D2F  INT_ENABLED
+            7D41              7D41  RESET_REGISTERS
+            7D72              7D72  STACK_SET
+            7DB2              7DB2  COPY_FLOPPY
+            7DDE              7DDE  JUMPING
+
+---- Section kernel -----------------------------------------------------------
+
+Real              Virtual           Name
+            7E87              7E87  ax_to_TTY
+            7E8A              7E8A  ax_to_TTY.loop
+            7E9C              7E9C  ax_to_TTY.loop_print
+            7EA7              7EA7  check_a20enabled
+            7ED1              7ED1  check_a20enabled.enabled
+            7ED7              7ED7  check_a20enabled.disabled
+            7EE2              7EE2  flush_screen_real
+            7EF8              7EF8  gdt_start
+            7EF8              7EF8  gdt_null
+            7F00              7F00  gdt_code
+            7F08              7F08  gdt_data
+            7F10              7F10  gdt_end
+            7F10              7F10  gdt_descriptor
+            7F16              7F16  JUMPING_SUCCEED
+            7F25              7F25  STRING_KERNEL
+            7F54              7F54  b32
+            8047              8047  print32
+            804F              804F  print32.loop
+            8062              8062  print32.done
+            8064              8064  LINE01
+            80B5              80B5  LINE02
+            8106              8106  LINE03
+            8157              8157  LINE04
+            81A8              81A8  LINE05
+            81F9              81F9  LINE06
+            824A              824A  EMPTY_LINE
+            829B              829B  WELCOME
+            82BB              82BB  PE_ENABLED
+            8306              8306  VGA_INFO
+

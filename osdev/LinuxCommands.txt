@@ -1,0 +1,72 @@
+Linux commands
+
+
+
+INSPECTING OBJECT FILES, ELF FORMAT
+readelf -all kernel.o
+objdump kernel.o (adding options for different sections, run objdump)
+nm kernel.o (shows symbols)
+total commander with anyelf (press F3 to open it with the viewer)
+objdump -d -M intel kernel.o (For intel assembly format yay !!!!) INTEL IN LOWERCASE FFFFFS!!!
+
+
+DISPLAY BIN FILE CONTENT
+xxd kernel.o 
+ 
+COMPILER STUFF
+
+gcc -dumpmachine
+gcc --version
+gcc kernel.c -o kernel.o
+gcc options:
+	--ffreestanding: not depending on OS (hosted)
+	-nostdlib (includes -nodefaultlibs and -nostartfiles)
+	-mno-red-zone (to avoid red zone stack growing)
+	-fno-exceptions, -fno-rtti (no c++)
+	-lgcc (at the very end always)
+gcc -v (built-in specs when it was built)
+
+Linux bash
+
+bash --version
+lsb_release -a (Linux version)
+exit
+clear
+ls or dir
+sudo whatever 
+
+
+GCC phases:
+
+Preprocessing
+
+> cpp hello.c > hello.i  
+
+
+compilation
+
+gcc -S hello.i
+
+assembly
+
+> as -o hello.o hello.s
+
+
+linker 
+
+ld -o hello.exe hello.o ...libraries...
+
+
+sudo passwd root , to enable the root user
+
+file * , to show files and folder with their types ... .
+
+fcc -dumpmachine
+
+
+sudo apt-get install gparted=0.16.1-1 , to insall isl library specific version. GCC 8.2 fails with 0.20... trying 0.18
+
+cross-compiler ready 1!!!! yay !!! this is the workflow: (in teh step-by-step document)
+
+They recommend compiling using this workflow: i686-elf-gcc -c kernel.c -o kernel.o -std=gnu99 -ffreestanding -O2 -Wall -Wextra
+

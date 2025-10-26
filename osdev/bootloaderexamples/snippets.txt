@@ -1,0 +1,67 @@
+check_A20:
+	; in real mode it just loops XD, better off doing it in protected
+	xchg bx, bx ; magic breakpoint
+	pushad ; push all registers 32 bits
+	mov edi, 0x112345 ; 1,123,141
+	mov esi, 0x012345 ; 74,565
+	xchg bx, bx ; magic breakpoint
+	mov [esi],esi     ;making sure that both addresses contain diffrent values.
+	xchg bx, bx ; magic breakpoint
+	mov [edi],edi     ;(if A20 line is cleared the two pointers would point to the address 0x012345 that would contain 0x112345 (edi)) 
+	xchg bx, bx ; magic breakpoint
+	cmpsd             ;compare addresses to see if the're equivalent.	
+	xchg bx, bx ; magic breakpoint
+	popad
+	jne A20_on
+	ret
+	
+A20_on:
+
+
+; This is my check (Edu) to verify whether or not Bochs enables by default A20. Indeed it does it. 
+; it used the trick of rolling over the edge of the memory 
+; #################### PLAYGROUND CODE HERE  ############################
+playground:
+jmp bypass_playground
+cli
+; this code below actually writes in 0x00100000 or 0x00000000, depending on a20 enable/disable
+; bochs starts with it ENABLED because it writes 0x99 in 0x00100000, and then 0x11 is written in 0x00000000 (wrap)
+xchg bx, bx ; magic breakpoint
+mov ax, 0xFFFF
+mov es, ax
+mov al, 0x99
+mov [es:0x0010], al
+mov eax, 0x00000000
+mov ax, 0x2400
+int 0x15
+xchg bx, bx ; magic breakpoint
+mov ax, 0xFFFF
+mov es, ax
+mov al, 0x11
+mov [es:0x0010], al
+bypass_playground:
+
+
+; XXXXXXXXXXXXXXXXXXX  END OF PLAYGROUND XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+
+
+
+
+cli
+; this code below actually writes in 0x00100000 or 0x00000000, depending on a20 enable/disable
+; bochs starts with it ENABLED because it writes 0x99 in 0x00100000, and then 0x11 is written in 0x00000000 (wrap)
+; 0x00100000 is the first byte after exactly 1 MB(0xFFFFF), we need 20 bits for this. 0xFFFF * 16 + 0x0010 =  0x100000
+;xchg bx, bx ; magic breakpoint
+mov ax, 0xFFFF
+mov es, ax
+mov al, 0x99
+mov [es:0x0010], al ; 0xFFFF * 16 + 0x0F = 0xFFFFF (1 MB) , we increase 1 ... (+ 0x10 instead of 0x0F) and crosses the 1 MB 0x100000
+mov eax, 0x00000000
+mov ax, 0x2400 ; 2400 = disable, 2401 = enable, 2402 = status of A20
+int 0x15
+;xchg bx, bx ; magic breakpoint
+mov ax, 0xFFFF ; TODO: cannot I just mov es, 0xFFFF??
+mov es, ax
+mov al, 0x11 ; care with this if we use for testing, we are potentially writing 0x0000 mem address
+mov [es:0x0010], al
